@@ -149,7 +149,7 @@
 
 Name:             mariadb
 Version:          10.3.11
-Release:          2%{?with_debug:.debug}%{?dist}
+Release:          1%{?with_debug:.debug}%{?dist}
 Epoch:            3
 
 Summary:          A very fast and robust SQL database server
@@ -185,10 +185,8 @@ Source72:         mariadb-server-galera.te
 # https://github.com/dciabrin/wsrep_sst_rsync_tunnel/blob/master/wsrep_sst_rsync_tunnel
 Source73:         wsrep_sst_rsync_tunnel
 
-#   Patch1: Fix python shebang to specificaly say the python version
+#    Patch1: Fix python shebang to specificaly say the python version
 Patch1:           %{pkgnamepatch}-shebang.patch
-#   Patch2: rhbz#1686818
-Patch2:           rhbz_1686818.patch
 #   Patch4: Red Hat distributions specific logrotate fix
 #   it would be big unexpected change, if we start shipping it now. Better wait for MariaDB 10.2
 Patch4:           %{pkgnamepatch}-logrotate.patch
@@ -696,7 +694,6 @@ sources.
 find . -name "*.jar" -type f -exec rm --verbose -f {} \;
 
 %patch1 -p1
-%patch2 -p1
 %patch4 -p1
 %patch7 -p1
 %patch9 -p1
@@ -1589,10 +1586,6 @@ fi
 %endif
 
 %changelog
-* Wed Mar 13 2019 Michal Schorm <mschorm@redhat.com> - 3:10.3.11-2
-- Added patch for rhbz#1686818
-  Resolves: #1686818
-
 * Mon Dec 10 2018 Michal Schorm <mschorm@redhat.com> - 3:10.3.11-1
 - Rebase to 10.3.11
 - Remove README.mysql-cnf as we don't ship example configuration files anymore
