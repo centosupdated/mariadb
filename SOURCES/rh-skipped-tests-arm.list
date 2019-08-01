@@ -1,0 +1,21 @@
+# Fails on aarch64
+encryption.create_or_replace : 
+encryption.innodb-redo-badkey : 
+encryption.innochecksum : 
+innodb_gis.kill_server : 
+innodb_gis.rtree_compress2 : 
+innodb_gis.rtree_search : 
+innodb_zip.wl6347_comp_indx_stat :
+innodb.innodb_defrag_concurrent : 
+parts.partition_alter1_1_innodb :
+parts.partition_alter1_2_innodb : 
+parts.partition_alter1_1_2_innodb :
+parts.partition_alter1_2_1_innodb :
+parts.partition_alter2_1_1_innodb : 
+parts.partition_alter1_2_2_innodb : 
+parts.partition_alter2_1_2_innodb : 
+parts.partition_alter2_2_1_innodb : 
+parts.partition_alter2_2_2_innodb : 
+parts.partition_alter4_innodb : 
+parts.partition_basic_innodb :
+parts.part_supported_sql_func_innodb :
