@@ -1,6 +1,2 @@
 # Fails on s390x
-binlog.binlog_flush_binlogs_delete_domain : 
-handler.heap : 
-handler.interface : 
-innodb_fts.innodb_fts_misc : 
-rpl.rpl_gtid_delete_domain : 
+handler.heap :
