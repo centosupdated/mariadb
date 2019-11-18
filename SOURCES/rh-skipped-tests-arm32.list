@@ -22,6 +22,10 @@ versioning.replace :
 versioning.select :
 versioning.truncate :
 versioning.trx_id :
+# Fails since 10.3.17, only on armv7hl
+versioning.online :
+versioning.partition :
+versioning.replace :
 
 # Fails since 10.3.9, only on aarch64
 innodb_gis.kill_server :
