@@ -200,6 +200,8 @@ Patch11:          %{pkgnamepatch}-covscan.patch
 #   Patch12: Downstream fix for a correct pkgconfig file location
 Patch12:          %{pkgnamepatch}-pcdir.patch
 
+Patch999:         mariadb-spider_on_armv7hl.patch
+
 BuildRequires:    cmake gcc-c++
 BuildRequires:    multilib-rpm-config
 BuildRequires:    selinux-policy-devel
@@ -700,6 +702,10 @@ find . -name "*.jar" -type f -exec rm --verbose -f {} \;
 %patch10 -p1
 %patch11 -p1
 %patch12 -p1
+
+%ifarch %{arm}
+%patch999 -p1
+%endif
 
 # workaround for upstream bug #56342
 #rm mysql-test/t/ssl_8k_key-master.opt
