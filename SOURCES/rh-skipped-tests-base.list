@@ -1,21 +1,27 @@
 # Fails everywhere
-innodb.innodb_defrag_binlog : 
-main.openssl_1 : 
-main.openssl_6975 : 
-main.ssl : 
-main.ssl_cert_verify : 
-main.ssl_cipher : 
-main.ssl_crl_clients : 
-main.ssl_7937 : 
-main.ssl_8k_key : 
-main.userstat : 
-perfschema.cnf_option : 
-perfschema.nesting : 
-perfschema.socket_summary_by_event_name_func : 
-perfschema.socket_summary_by_instance_func : 
-rpl.rpl_row_img_blobs : 
-rpl.rpl_row_img_eng_min : 
-rpl.rpl_row_img_eng_noblob : 
-sys_vars.slave_parallel_threads_basic : 
-# Fails on i686
+innodb.innodb_defrag_binlog :
+main.mysql :
+main.ssl_7937 :
+main.ssl_8k_key :
+main.ssl_crl :
+main.userstat :
+perfschema.cnf_option :
+perfschema.nesting :
+perfschema.socket_summary_by_event_name_func :
+perfschema.socket_summary_by_instance_func :
+rpl.rpl_row_img_blobs :
+rpl.rpl_row_img_eng_min :
+rpl.rpl_row_img_eng_noblob :
+sys_vars.slave_parallel_threads_basic :
+unit.conc_ps_bugs :
+versioning.update-big :
+# Fails only on i686
 main.myisampack : 
+
+
+
+
+
+
+
+
