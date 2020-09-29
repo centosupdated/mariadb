@@ -3,7 +3,7 @@
 %bcond_with tokudb
 
 Name: mariadb
-Version: 5.5.65
+Version: 5.5.68
 Release: 1%{?dist}
 Epoch: 1
 
@@ -52,8 +52,7 @@ Patch17: mariadb-covscan-signexpr.patch
 Patch18: mariadb-covscan-stroverflow.patch
 Patch20: mariadb-mysql_secure_installation.patch
 Patch21: mariadb-norelocatable.patch
-
-Patch999: main.events_bugs_01-01-2020-timebomb.patch
+Patch22: mariadb-client-memory-leak.patch
 
 BuildRequires: perl, readline-devel, openssl-devel
 BuildRequires: cmake, ncurses-devel, zlib-devel, libaio-devel
@@ -229,8 +228,7 @@ MariaDB is a community developed branch of MySQL.
 %patch18 -p1
 %patch20 -p1
 %patch21 -p1
-
-%patch999 -p1
+%patch22 -p1
 
 # workaround for upstream bug #56342
 rm -f mysql-test/t/ssl_8k_key-master.opt
@@ -735,6 +733,26 @@ fi
 %{_mandir}/man1/mysql_client_test.1*
 
 %changelog
+* Wed May 13 2020 Michal Schorm <mschorm@redhat.com> - 1:5.5.68-1
+- Rebase to 5.5.68
+  This is the last upstream release. This major version reached upstream EOL
+- Related to: rhbz#1834835
+
+* Thu Mar 26 2020 Lukas Javorsky <ljavorsk@redhat.com> - 1:5.5.67-2
+- Resolves: rhbz#1689827
+
+* Tue Feb 25 2020 Michal Schorm <mschorm@redhat.com> - 1:5.5.67-1
+- Rebase to 5.5.67
+- Related to: rhbz#1834835
+- CVE's fixed: rhbz#1821939
+  CVE-2020-2574
+
+* Mon Nov 18 2019 Michal Schorm <mschorm@redhat.com> - 1:5.5.66-1
+- Rebase to 5.5.66
+- Related to: rhbz#1834835
+- CVE's fixed: rhbz#1769276 rhbz#1830110
+  CVE-2019-2974 CVE-2020-2780
+
 * Sat Aug 17 2019 Honza Horak <hhorak@redhat.com> - 1:5.5.65-1
 - Rebase to 5.5.65
   Also fixes:
