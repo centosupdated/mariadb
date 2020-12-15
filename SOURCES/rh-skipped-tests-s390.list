@@ -1,2 +1,3 @@
 # Fails on s390x
-handler.heap :
+disks.disks :
+disks.disks_notembedded :
