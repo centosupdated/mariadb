@@ -52,3 +52,9 @@ main.ssl_system_ca                           :
 # Fails since 10.5.7
 innodb.innodb_wl6326_big                     :
 plugins.feedback_plugin_load                 :
+
+# Fails only on i686
+main.myisampack                              :
+
+# Fails everywhere in 10.5.8
+rpl.rpl_innodb_mixed_dml                     :
