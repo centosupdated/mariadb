@@ -1,9 +1,4 @@
 # Fails on ppc64le
-encryption.create_or_replace :
-innodb_gis.rtree_compress2 :
-innodb.innodb_buffer_pool_resize :
-innodb.innodb_defrag_concurrent :
-
 parts.partition_alter1_1_innodb :
 parts.partition_alter1_2_innodb : 
 parts.partition_alter1_1_2_innodb :
@@ -17,5 +12,19 @@ parts.partition_alter4_innodb :
 parts.partition_basic_innodb :
 parts.part_supported_sql_func_innodb :
 
-# Check of testcase failed:
-sys_vars.innodb_buffer_pool_size_basic :
+rpl.rpl_loaddata_m :
+
+#
+stress.ddl_innodb :
+
+innodb.innodb_buffer_pool_resize :
+innodb.innodb_buffer_pool_resize_with_chunks :
+innodb.innodb_bulk_create_index :
+innodb.innodb_defrag_binlog :
+innodb.innodb_defrag_concurrent :
+innodb_gis.kill_server :
+gcol.innodb_virtual_basic :
+
+# Unstable (randomly failing) tests
+innodb_gis.rtree_search :
+main.type_ranges :
