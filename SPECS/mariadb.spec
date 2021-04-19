@@ -142,8 +142,8 @@
 %global sameevr   %{epoch}:%{version}-%{release}
 
 Name:             mariadb
-Version:          10.3.27
-Release:          3%{?with_debug:.debug}%{?dist}
+Version:          10.3.28
+Release:          1%{?with_debug:.debug}%{?dist}
 Epoch:            3
 
 Summary:          A very fast and robust SQL database server
@@ -1588,6 +1588,9 @@ fi
 %endif
 
 %changelog
+* Wed Mar 24 2021 Michal Schorm <mschorm@redhat.com> - 3:10.3.28-1
+- Rebase to 10.3.28
+
 * Thu Dec 03 2020 Michal Schorm <mschorm@redhat.com> - 3:10.3.27-3
 - Remove mariadb_rpl.h from includedir
   This file is shipped in mariadb-connector-c package
