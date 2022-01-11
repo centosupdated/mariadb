@@ -154,7 +154,7 @@
 
 Name:             mariadb
 Version:          10.5.12
-Release:          3%{?with_debug:.debug}%{?dist}
+Release:          4%{?with_debug:.debug}%{?dist}
 Epoch:            3
 
 Summary:          A very fast and robust SQL database server
@@ -1648,6 +1648,10 @@ fi
 %endif
 
 %changelog
+* Thu Nov 18 2021 Honza Horak <hhorak@redhat.com> - 3:10.5.12-4
+- Use OpenSSL 3.0.0 patch from upstream
+  Related: #1991498
+
 * Mon Oct 11 2021 Michal Schorm <mschorm@redhat.com> - 3:10.5.12-3
 - Add wsrep_sst_rsync_tunnel script
 
