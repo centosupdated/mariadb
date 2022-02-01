@@ -55,3 +55,15 @@ plugins.feedback_plugin_load                 :
 
 # Fails only on RHEL 9 BETA on i686 architecture
 main.myisampack                              :
+
+# Fails on all arches since 10.5.13 on CentOS Stream 9
+oqgraph.regression_mdev6345                  :
+type_test.type_test_double                   :
+# Fails only on i686 since 10.5.13 on CentOS Stream 9
+oqgraph.general-innodb                       :
+oqgraph.general-Aria                         :
+oqgraph.general-MyISAM                       :
+oqgraph.legacy_upgrade                       :
+oqgraph.regression_1133093                   :
+oqgraph.regression_1196036                   :
+oqgraph.regression_1213120                   :
