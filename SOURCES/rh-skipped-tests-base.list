@@ -58,3 +58,7 @@ main.myisampack                              :
 
 # Fails everywhere in 10.5.8
 rpl.rpl_innodb_mixed_dml                     :
+
+# Since 10.5.10
+sys_vars.tcp_nodelay                         :
+innodb.restart                               :
