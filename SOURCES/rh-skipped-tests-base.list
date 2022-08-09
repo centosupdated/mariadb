@@ -67,3 +67,8 @@ oqgraph.legacy_upgrade                       :
 oqgraph.regression_1133093                   :
 oqgraph.regression_1196036                   :
 oqgraph.regression_1213120                   :
+
+# Fails since RHEL 9.0.0 GA
+# TLSv1.0 and TLSv1.1 are not allowed anymore
+# https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/security_hardening/index
+main.tls_version1                            :
